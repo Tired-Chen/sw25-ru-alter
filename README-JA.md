@@ -1,12 +1,14 @@
 # Sword World 2.5 Alter — Foundry VTT v14 用（sw25-ru-alter）
 
-[English](README.md) · [Русский](README-RU.md)
+[English](https://github.com/Tired-Chen/sw25-ru-alter/blob/feature/alter-sheet/README.md) · [Русский](https://github.com/Tired-Chen/sw25-ru-alter/blob/feature/alter-sheet/README-RU.md)
+
+バイブコーディングでどこまでできるかを試しながら、自分の卓に合わせてキャラクターシートを調整するプロジェクトです。
 
 Foundry Virtual Tabletop（v14）で『ソード・ワールド2.5』を遊ぶための、非公式のファンメイドのゲームシステムです。キャラクター・魔物シート、ダイスロール、戦闘、魔法、効果の処理を自動化します。インターフェースは英語・ロシア語・日本語・韓国語に対応しています。
 
 > **ベータ版です。** 遊べる状態ですが、テストしたのは1グループだけです。不具合は [Issues](https://github.com/Tired-Chen/sw25-ru-alter/issues) へお願いします。
 
-Alter は [SW25-ru](https://github.com/IIP0CTOy/sw25-ru) をベースにしています。SW25-ru は Jean.N さんと協力者の皆さんによる [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt)（MITライセンス）のフォークです。
+Alter は [SW25-ru](https://github.com/IIP0CTOy/sw25-ru) をベースにしています。SW25-ru は、Jean.N さんによる [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt) を [IIP0CTOy](https://github.com/IIP0CTOy/sw25-ru) さんがフォークしたものです（MITライセンス）。
 
 ## 権利と免責事項
 

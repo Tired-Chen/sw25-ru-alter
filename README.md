@@ -1,12 +1,14 @@
 # Sword World 2.5 Alter for Foundry VTT v14 (sw25-ru-alter)
 
-[日本語](README-JA.md) · [Русский](README-RU.md)
+[日本語](https://github.com/Tired-Chen/sw25-ru-alter/blob/feature/alter-sheet/README-JA.md) · [Русский](https://github.com/Tired-Chen/sw25-ru-alter/blob/feature/alter-sheet/README-RU.md)
+
+Testing the limits of vibe coding and adapting the character sheet to my group's needs.
 
 An unofficial, fan-made game system that automates Sword World 2.5 play in Foundry Virtual Tabletop (v14): character and monster sheets, dice rolls, combat, spells and effects. The interface is available in English, Russian, Japanese and Korean.
 
 > **Beta.** The system is playable, but it has been tested by one group. Please report bugs: [Issues](https://github.com/Tired-Chen/sw25-ru-alter/issues).
 
-Alter is based on [SW25-ru](https://github.com/IIP0CTOy/sw25-ru), a fork of [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt) by Jean.N and contributors (MIT licence).
+Alter is based on [SW25-ru](https://github.com/IIP0CTOy/sw25-ru), [IIP0CTOy](https://github.com/IIP0CTOy/sw25-ru)'s fork of Jean.N's [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt) (MIT licence).
 
 ## Rights and disclaimer
 
