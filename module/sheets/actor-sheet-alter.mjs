@@ -8,15 +8,17 @@ export class SW25CharacterSheetAlter extends SW25CharacterSheetNew {
       const document = items.ownerDocument;
       const scope = game.system.id;
       balances.classList.add("alter-balances");
+      balances.querySelector(".resource-label label .tooltip-text")
+        ?.classList.replace("tooltip-text", "alter-money-caption");
       for (const [key, title, iconClass] of [
-        ["deposit", "Deposit", "fa-building-columns"],
-        ["debt", "Debt", "fa-house-crack"],
+        ["deposit", "Deposit", "fa-solid fa-building-columns"],
+        ["debt", "Debt", "alter-cracked-coin"],
       ]) {
         const counter = document.createElement("label");
         counter.className = "resource-label alter-balance";
 
         const icon = document.createElement("i");
-        icon.classList.add("fa-solid", iconClass);
+        icon.className = iconClass;
         icon.setAttribute("aria-hidden", "true");
         const caption = document.createElement("span");
         caption.textContent = game.i18n.localize(`SW25.AlterSheet.${title}`);
