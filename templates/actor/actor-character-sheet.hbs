@@ -98,7 +98,6 @@
     </section>
 
     <section class="header__title">
-      {{#if alterRecord}}<label>{{localize "SW25.CharacterName"}}</label>{{/if}}
       <h1 class="header__title--name">
       {{#if system.isEdit}}
         <input class="header--input" id="{{actor._id}}name" name="name" type="text" value="{{actor.name}}" placeholder="Name"/>
@@ -111,46 +110,31 @@
     <section class="header__overview">
       {{#if system.isEdit}}
         <div class="header__overview--race">
-          {{#if alterRecord}}<label>{{localize "SW25.Race"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}race" type="text" name="system.race" value="{{system.race}}" placeholder="{{localize "SW25.Race"}}" data-dtype="String" data-tooltip="{{localize "SW25.Race"}}"/>
         </div>
         <div class="header__overview--gender">
-          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Gender"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}gender" type="text" name="system.attributes.gender" value="{{system.attributes.gender}}" placeholder="{{localize "SW25.Attributes.Gender"}}" data-dtype="String" data-tooltip="{{localize "SW25.Attributes.Gender"}}"/>
         </div>
         <div class="header__overview--age">
-          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Age"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}age" type="number" name="system.attributes.age" value="{{system.attributes.age}}" placeholder="{{localize "SW25.Attributes.Age"}}" data-dtype="Number" data-tooltip="{{localize "SW25.Attributes.Age"}}"/>
         </div>
         <div class="header__overview--rank-input">
-          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Honer.Rank"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}rank" type="text" name="system.attributes.honer.rank" value="{{system.attributes.honer.rank}}" placeholder="{{localize "SW25.Attributes.Honer.Rank"}}" data-dtype="String" data-tooltip="{{localize "SW25.Attributes.Honer.Rank"}}"/>
         </div>
         <div class="header__overview--honer">
-          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Honer.Label"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}honer" type="number" name="system.attributes.honer.value" value="{{system.attributes.honer.value}}" placeholder="{{localize "SW25.Attributes.Honer.Label"}}" data-dtype="Number" data-tooltip="{{localize "SW25.Attributes.Honer.Label"}}"/>
         </div>
       {{else}}
         <div class="header__overview--race">
-          {{#if alterRecord}}
-            <label>{{localize "SW25.Race"}}</label><span>{{system.race}}</span>
-          {{else}}
           {{system.race}}
           &nbsp;/&nbsp;{{system.attributes.gender}}
           &nbsp;/&nbsp;{{localize "SW25.Attributes.AgeLabel" age=system.attributes.age}}
-          {{/if}}
         </div>
-        {{#if alterRecord}}
-          <div class="header__overview--gender"><label>{{localize "SW25.Attributes.Gender"}}</label><span>{{system.attributes.gender}}</span></div>
-          <div class="header__overview--age"><label>{{localize "SW25.Attributes.Age"}}</label><span>{{system.attributes.age}}</span></div>
-        {{/if}}
         <div class="header__overview--rank">
-          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Honer.Rank"}}</label>{{/if}}
           <i class="fa-solid fa-medal"></i>{{system.attributes.honer.rank}}
         </div>
         <div class="header__overview--honer">
-          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Honer.Label"}}</label>{{/if}}
-          {{#unless alterRecord}}/ {{/unless}}{{system.attributes.honer.value}}
+          / {{system.attributes.honer.value}}
         </div>
       {{/if}}
     </section>
@@ -276,7 +260,7 @@
         </div>
       </div>
 
-      <div class="property-col alter-fumbles">
+      <div class="property-col">
         <label class="property--label-col" for="{{actor._id}}fumble" class="resource-label">{{localize "SW25.Attributes.Fumble"}}</label>
         <div class="property--value adjustable-container">
           <a class="adjustment-button" data-action="decrease" data-property="system.attributes.fumble">
@@ -338,7 +322,7 @@
                   </div>
                   <div class="textalign-center">
                     <div class="resource-label flexlarge" data-label="{{ability.label}}">{{ability.label}}</div>
-                    <div class="ability-mod resource-label-l" style="font-size: 1.2em;" data-label="{{ability.label}}"><span class="alter-score">{{ability.value}}</span> <span class="alter-modifier">({{numberFormat ability.mod decimals=0 sign=true}})</span></div>
+                    <div class="ability-mod resource-label-l" style="font-size: 1.2em;" data-label="{{ability.label}}">{{ability.value}} ({{numberFormat ability.mod decimals=0 sign=true}})</div>
                   </div>
                 {{else}}
                   {{#if (isEven @index)}}
@@ -361,7 +345,7 @@
                   </div>
                   <div class="textalign-center">
                     <div class="resource-label flexlarge" data-label="{{ability.label}}">{{ability.label}}</div>
-                    <div class="ability-mod resource-label-l" style="font-size: 1.2em;" data-label="{{ability.label}}"><span class="alter-score">{{ability.value}}</span> <span class="alter-modifier">({{numberFormat ability.mod decimals=0 sign=true}})</span></div>
+                    <div class="ability-mod resource-label-l" style="font-size: 1.2em;" data-label="{{ability.label}}">{{ability.value}} ({{numberFormat ability.mod decimals=0 sign=true}})</div>
                   </div>
                 {{/if}}
               {{/each}}
@@ -521,10 +505,10 @@
 
     {{!-- Owned Features Tab --}}
     <div class="tab features" data-group="primary" data-tab="features">
-      <div class="alter-race">
+      <div>
         {{> "systems/sw25-ru-alter/templates/actor/parts/actor-raceabilities.hbs"}}
       </div>
-      <div class="alter-feats">
+      <div>
         {{> "systems/sw25-ru-alter/templates/actor/parts/actor-combatabilities.hbs"}}
       </div>
       {{#if eashow}}
@@ -933,13 +917,6 @@
 
     {{!-- Owned Items Tab --}}
     <div class="tab items" data-group="primary" data-tab="items">
-      {{#if alterRecord}}
-      <div class="alter-inventory-layout">
-        <label class="alter-loot-notes">
-          <span>{{localize "SW25.AlterSheet.LootNotes"}}</span>
-          <textarea name="{{lootNotesField}}" rows="12" {{#unless editable}}readonly{{/unless}}>{{lootNotes}}</textarea>
-        </label>
-      {{/if}}
       <div class="flexcol margin-s">
         <div class="grid grid-4col nogapmargin">
           <div class="grid-span-3"></div>
@@ -958,15 +935,12 @@
           {{> "systems/sw25-ru-alter/templates/actor/parts/actor-accessories.hbs"}}
         </div>
       </div>
-      {{#if alterRecord}}
-      </div>
-      {{/if}}
     </div>
 
     {{!-- Biography Tab --}}
     <div class="tab description flexcol" data-group="primary" data-tab="description">
       <div class="grid grid-5col margin-s">
-        <div class="grid-span-2 alter-languages">
+        <div class="grid-span-2">
           {{> "systems/sw25-ru-alter/templates/actor/parts/actor-languages.hbs"}}
         </div>
         <div class="flexcol grid-span-3">
@@ -985,7 +959,7 @@
                 {{selectOptions config.actorClasses selected=system.classType localize=true blank="SW25.Item.None"}}
               </select>
             </div>
-            <div class="grid-span-2 alter-soulscars" style="text-align: center;">
+            <div class="grid-span-2" style="text-align: center;">
               <label for="{{actor._id}}impurity" class="resource-label">{{localize "SW25.Attributes.Impurity"}}</label>
               <div class="adjustable-container">
                 <a class="adjustment-button" data-action="decrease" data-property="system.attributes.impurity">

@@ -203,12 +203,7 @@
       "Unidentifiedmon": "不明の魔物"
     },
     "AlterSheet": {
-      "LootNotes": "魔物からの戦利品",
-      "Base": "基本値",
-      "Correction": "補正",
-      "Growth": "成長",
-      "Scores": "能力値",
-      "Modifiers": "ボーナス"
+      "CustomNotes": "自由記入メモ"
     },
     "SheetLabels": {
       "Actor": "SW25キャラクターシート",

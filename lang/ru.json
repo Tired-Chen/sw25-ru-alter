@@ -287,12 +287,7 @@
       "Unidentifiedmon": "Неопознанный монстр"
     },
     "AlterSheet": {
-      "LootNotes": "Добыча с монстров",
-      "Base": "База",
-      "Correction": "Поправка",
-      "Growth": "Рост",
-      "Scores": "Характеристики",
-      "Modifiers": "Бонусы"
+      "CustomNotes": "Личные заметки"
     },
     "SheetLabels": {
       "Actor": "Лист персонажа SW25",

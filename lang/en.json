@@ -277,12 +277,7 @@
       "Unidentifiedmon": "Unidentified Monster"
     },
     "AlterSheet": {
-      "LootNotes": "Monster loot",
-      "Base": "Base",
-      "Correction": "Correction",
-      "Growth": "Growth",
-      "Scores": "Ability scores",
-      "Modifiers": "Modifiers"
+      "CustomNotes": "Custom Notes"
     },
     "SheetLabels": {
       "Actor": "SW25 Actor Sheet",

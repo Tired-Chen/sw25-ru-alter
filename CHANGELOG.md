@@ -1,7 +1,7 @@
 # CHANGELOG
 
 ## 2.4.2-alter
-- Add an optional Alter character sheet with compact sections and horizontal tabs, using the existing classic character form and automation.
+- Add an optional Alter character sheet based on the default character sheet, with collapsible Custom Notes in the Items tab.
 - Start the Alter release line with the `-alter` version suffix.
 
 ## 2.4.1-ru.12.4
