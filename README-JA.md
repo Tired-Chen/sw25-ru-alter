@@ -65,9 +65,6 @@ https://github.com/IIP0CTOy/sw25-ru/releases/latest/download/system.json
 
 **元の sw25-fvtt との併用について：** このシステムのIDは `sw25-ru` で、元の `sw25` とは別のシステムです。同じFoundryに両方入れられますが、ワールドはどちらか一方のシステムで作ります。
 
-## 応援について
-
-本システムは無料です。作者を応援していただける場合は [Boosty](https://boosty.to/iipoctoy_foundry_vvt) からお願いします（日本のカードも使えます。登録が必要です）。BOOTHのBOOSTは作者が受け取れないため、ご遠慮ください。
 
 ## クレジット
 
