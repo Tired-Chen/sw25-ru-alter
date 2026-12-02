@@ -11,7 +11,9 @@ export class SW25CharacterSheetAlter extends SW25CharacterSheetNew {
       notes.addEventListener("toggle", () => { this._customNotesOpen = notes.open; });
 
       const summary = document.createElement("summary");
-      summary.textContent = game.i18n.localize("SW25.AlterSheet.CustomNotes");
+      const label = document.createElement("span");
+      label.textContent = game.i18n.localize("SW25.AlterSheet.CustomNotes");
+      summary.append(label);
 
       const field = document.createElement("textarea");
       field.name = `flags.${game.system.id}.lootNotes`;

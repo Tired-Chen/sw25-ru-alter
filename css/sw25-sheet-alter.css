@@ -1,18 +1,58 @@
 .sw25n-app .alter-custom-notes {
   margin: 0.5rem;
-  padding: 0.4rem 0.6rem;
-  border: 1px solid var(--color-border-light-tertiary, #999);
+  overflow: hidden;
+  background: var(--sw-vellum);
+  color: var(--sw-ink);
+  border: 1px solid var(--sw-vellum-line);
+  border-radius: var(--sw-r);
 }
 
 .sw25n-app .alter-custom-notes > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   cursor: pointer;
-  font-weight: bold;
+}
+
+.sw25n-app .alter-custom-notes > summary::-webkit-details-marker {
+  display: none;
+}
+
+.sw25n-app .alter-custom-notes > summary > span {
+  padding: 3px 14px 3px 10px;
+  background: var(--sw-steel-3);
+  color: var(--sw-pale);
+  border-radius: 0 0 var(--sw-r) 0;
+  font: 700 14px var(--sw-f-label);
+  letter-spacing: 0.07em;
+}
+
+.sw25n-app .alter-custom-notes > summary::after {
+  content: "+" / "";
+  margin-inline: 10px;
+  color: var(--sw-ink-soft);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.sw25n-app .alter-custom-notes[open] > summary::after {
+  content: "−" / "";
+}
+
+.sw25n-app .alter-custom-notes > summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
 }
 
 .sw25n-app .alter-custom-notes > textarea {
+  display: block;
   box-sizing: border-box;
-  width: 100%;
-  margin-top: 0.4rem;
+  width: calc(100% - 16px);
+  margin: 6px 8px 8px;
   padding: 0.4rem;
+  background: rgba(255, 255, 255, 0.7);
+  color: var(--sw-ink);
+  border: 1px solid var(--sw-vellum-line);
+  border-radius: var(--sw-r-s);
   resize: vertical;
 }
