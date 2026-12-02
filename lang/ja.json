@@ -202,12 +202,21 @@
       "Usespell": "魔法・特技使用",
       "Unidentifiedmon": "不明の魔物"
     },
+    "AlterSheet": {
+      "LootNotes": "魔物からの戦利品",
+      "Base": "基本値",
+      "Correction": "補正",
+      "Growth": "成長",
+      "Scores": "能力値",
+      "Modifiers": "ボーナス"
+    },
     "SheetLabels": {
       "Actor": "SW25キャラクターシート",
       "Item": "SW25アイテムシート",
       "ActiveEffect": "SW25バフデバフシート",
       "ActorNew": "SW25 — 新シート",
-      "ActorCompact": "SW25 — コンパクトシート"
+      "ActorCompact": "SW25 — コンパクトシート",
+      "ActorAlter": "Sword World 2.5 — Alter Sheet"
     },
     "Actor": {
       "ColorSetting": {

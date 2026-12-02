@@ -8,7 +8,7 @@ export class SW25ActiveEffectConfigV1 extends foundry.applications.sheets.Active
     //return foundry.utils.mergeObject(super.defaultOptions, {
     return foundry.utils.mergeObject(super.defaultOptions, {
       classes: ["sw25", "sheet", "active-effect-sheet"],
-      template: "systems/Sw25-ru-alter/templates/effect/active-effect-config.hbs",
+      template: "systems/sw25-ru-alter/templates/effect/active-effect-config.hbs",
     });
   }
 

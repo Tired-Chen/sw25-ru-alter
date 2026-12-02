@@ -276,12 +276,21 @@
       "Usespell": "Use Spells",
       "Unidentifiedmon": "Unidentified Monster"
     },
+    "AlterSheet": {
+      "LootNotes": "Monster loot",
+      "Base": "Base",
+      "Correction": "Correction",
+      "Growth": "Growth",
+      "Scores": "Ability scores",
+      "Modifiers": "Modifiers"
+    },
     "SheetLabels": {
       "Actor": "SW25 Actor Sheet",
       "Item": "SW25 Item Sheet",
       "ActiveEffect": "SW25 Effect Sheet",
       "ActorNew": "SW25 — new sheet",
-      "ActorCompact": "SW25 — compact sheet"
+      "ActorCompact": "SW25 — compact sheet",
+      "ActorAlter": "Sword World 2.5 — Alter Sheet"
     },
     "Actor": {
       "ColorSetting": {

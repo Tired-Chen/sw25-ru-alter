@@ -2758,7 +2758,7 @@ export class SW25Item extends Item {
             },
           };
           chatData.content = await foundry.applications.handlebars.renderTemplate(
-            "systems/Sw25-ru-alter/templates/roll/roll-applyall.hbs",
+            "systems/sw25-ru-alter/templates/roll/roll-applyall.hbs",
             {
               apply: chatapply,
               checktype: checktype,
@@ -2848,7 +2848,7 @@ export class SW25Item extends Item {
       }
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-item.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-item.hbs",
         {
           description: chatDescription,
           spell: spell,
@@ -2987,7 +2987,7 @@ export class SW25Item extends Item {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
         {
           formula: chatFormula,
           tooltip: await roll.getTooltip(),
@@ -3144,7 +3144,7 @@ export class SW25Item extends Item {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
         {
           formula: chatFormula,
           tooltip: await roll.fakeResult.getTooltip(),

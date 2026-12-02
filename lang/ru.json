@@ -286,12 +286,21 @@
       "Usespell": "Использует заклинания",
       "Unidentifiedmon": "Неопознанный монстр"
     },
+    "AlterSheet": {
+      "LootNotes": "Добыча с монстров",
+      "Base": "База",
+      "Correction": "Поправка",
+      "Growth": "Рост",
+      "Scores": "Характеристики",
+      "Modifiers": "Бонусы"
+    },
     "SheetLabels": {
       "Actor": "Лист персонажа SW25",
       "Item": "Лист предмета SW25",
       "ActiveEffect": "Лист эффекта SW25",
       "ActorNew": "SW25 — новый лист",
-      "ActorCompact": "SW25 — компактный лист"
+      "ActorCompact": "SW25 — компактный лист",
+      "ActorAlter": "Sword World 2.5 — Alter Sheet"
     },
     "Actor": {
       "ColorSetting": {

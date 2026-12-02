@@ -98,6 +98,7 @@
     </section>
 
     <section class="header__title">
+      {{#if alterRecord}}<label>{{localize "SW25.CharacterName"}}</label>{{/if}}
       <h1 class="header__title--name">
       {{#if system.isEdit}}
         <input class="header--input" id="{{actor._id}}name" name="name" type="text" value="{{actor.name}}" placeholder="Name"/>
@@ -110,31 +111,46 @@
     <section class="header__overview">
       {{#if system.isEdit}}
         <div class="header__overview--race">
+          {{#if alterRecord}}<label>{{localize "SW25.Race"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}race" type="text" name="system.race" value="{{system.race}}" placeholder="{{localize "SW25.Race"}}" data-dtype="String" data-tooltip="{{localize "SW25.Race"}}"/>
         </div>
         <div class="header__overview--gender">
+          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Gender"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}gender" type="text" name="system.attributes.gender" value="{{system.attributes.gender}}" placeholder="{{localize "SW25.Attributes.Gender"}}" data-dtype="String" data-tooltip="{{localize "SW25.Attributes.Gender"}}"/>
         </div>
         <div class="header__overview--age">
+          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Age"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}age" type="number" name="system.attributes.age" value="{{system.attributes.age}}" placeholder="{{localize "SW25.Attributes.Age"}}" data-dtype="Number" data-tooltip="{{localize "SW25.Attributes.Age"}}"/>
         </div>
         <div class="header__overview--rank-input">
+          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Honer.Rank"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}rank" type="text" name="system.attributes.honer.rank" value="{{system.attributes.honer.rank}}" placeholder="{{localize "SW25.Attributes.Honer.Rank"}}" data-dtype="String" data-tooltip="{{localize "SW25.Attributes.Honer.Rank"}}"/>
         </div>
         <div class="header__overview--honer">
+          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Honer.Label"}}</label>{{/if}}
           <input class="header--input" id="{{actor._id}}honer" type="number" name="system.attributes.honer.value" value="{{system.attributes.honer.value}}" placeholder="{{localize "SW25.Attributes.Honer.Label"}}" data-dtype="Number" data-tooltip="{{localize "SW25.Attributes.Honer.Label"}}"/>
         </div>
       {{else}}
         <div class="header__overview--race">
+          {{#if alterRecord}}
+            <label>{{localize "SW25.Race"}}</label><span>{{system.race}}</span>
+          {{else}}
           {{system.race}}
           &nbsp;/&nbsp;{{system.attributes.gender}}
           &nbsp;/&nbsp;{{localize "SW25.Attributes.AgeLabel" age=system.attributes.age}}
+          {{/if}}
         </div>
+        {{#if alterRecord}}
+          <div class="header__overview--gender"><label>{{localize "SW25.Attributes.Gender"}}</label><span>{{system.attributes.gender}}</span></div>
+          <div class="header__overview--age"><label>{{localize "SW25.Attributes.Age"}}</label><span>{{system.attributes.age}}</span></div>
+        {{/if}}
         <div class="header__overview--rank">
+          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Honer.Rank"}}</label>{{/if}}
           <i class="fa-solid fa-medal"></i>{{system.attributes.honer.rank}}
         </div>
         <div class="header__overview--honer">
-          / {{system.attributes.honer.value}}
+          {{#if alterRecord}}<label>{{localize "SW25.Attributes.Honer.Label"}}</label>{{/if}}
+          {{#unless alterRecord}}/ {{/unless}}{{system.attributes.honer.value}}
         </div>
       {{/if}}
     </section>
@@ -260,7 +276,7 @@
         </div>
       </div>
 
-      <div class="property-col">
+      <div class="property-col alter-fumbles">
         <label class="property--label-col" for="{{actor._id}}fumble" class="resource-label">{{localize "SW25.Attributes.Fumble"}}</label>
         <div class="property--value adjustable-container">
           <a class="adjustment-button" data-action="decrease" data-property="system.attributes.fumble">
@@ -322,7 +338,7 @@
                   </div>
                   <div class="textalign-center">
                     <div class="resource-label flexlarge" data-label="{{ability.label}}">{{ability.label}}</div>
-                    <div class="ability-mod resource-label-l" style="font-size: 1.2em;" data-label="{{ability.label}}">{{ability.value}} ({{numberFormat ability.mod decimals=0 sign=true}})</div>
+                    <div class="ability-mod resource-label-l" style="font-size: 1.2em;" data-label="{{ability.label}}"><span class="alter-score">{{ability.value}}</span> <span class="alter-modifier">({{numberFormat ability.mod decimals=0 sign=true}})</span></div>
                   </div>
                 {{else}}
                   {{#if (isEven @index)}}
@@ -345,7 +361,7 @@
                   </div>
                   <div class="textalign-center">
                     <div class="resource-label flexlarge" data-label="{{ability.label}}">{{ability.label}}</div>
-                    <div class="ability-mod resource-label-l" style="font-size: 1.2em;" data-label="{{ability.label}}">{{ability.value}} ({{numberFormat ability.mod decimals=0 sign=true}})</div>
+                    <div class="ability-mod resource-label-l" style="font-size: 1.2em;" data-label="{{ability.label}}"><span class="alter-score">{{ability.value}}</span> <span class="alter-modifier">({{numberFormat ability.mod decimals=0 sign=true}})</span></div>
                   </div>
                 {{/if}}
               {{/each}}
@@ -354,7 +370,7 @@
 
             {{!-- <section class="main grid-span-3">
               <div>
-                {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-skills.hbs"}}
+                {{> "systems/sw25-ru-alter/templates/actor/parts/actor-skills.hbs"}}
               </div>
             </section> --}}
           </div>
@@ -444,7 +460,7 @@
                 </select>
               </div>
               <div>
-                {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-resources.hbs"}}
+                {{> "systems/sw25-ru-alter/templates/actor/parts/actor-resources.hbs"}}
               </div>
             </div>
           </div>
@@ -454,14 +470,14 @@
           </div>
           <div class="grid grid-4col gap-s">
             <div class="grid-span-4">
-              {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-battlechecks.hbs"}}
+              {{> "systems/sw25-ru-alter/templates/actor/parts/actor-battlechecks.hbs"}}
             </div>        
           </div>
         </div>
 
         {{!-- Actor-adventure tabs --}}
         <div class="tab adventure" data-group="sidebar" data-tab="adventure" data-scrollable="true" id="sidebar-adventure">
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-checks.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-checks.hbs"}}
         </div>
 
       </section>
@@ -487,118 +503,118 @@
 
     {{!-- Check Tab --}}
     <div class="tab check" data-group="primary" data-tab="check">
-      {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-checkskills.hbs"}}
+      {{> "systems/sw25-ru-alter/templates/actor/parts/actor-checkskills.hbs"}}
     </div>
 
     {{!--  Battle Tab --}}
     <div class="tab battle flexcol" data-group="primary" data-tab="battle">
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-battleweapons.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-battleweapons.hbs"}}
       </div>
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-battlearmors.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-battlearmors.hbs"}}
       </div>
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-battleaccessories.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-battleaccessories.hbs"}}
       </div>
     </div>
 
     {{!-- Owned Features Tab --}}
     <div class="tab features" data-group="primary" data-tab="features">
-      <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-raceabilities.hbs"}}
+      <div class="alter-race">
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-raceabilities.hbs"}}
       </div>
-      <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-combatabilities.hbs"}}
+      <div class="alter-feats">
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-combatabilities.hbs"}}
       </div>
       {{#if eashow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-enhancearts.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-enhancearts.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-enhancearts.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-enhancearts.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if msshow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-magicalsongs.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-magicalsongs.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-magicalsongs.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-magicalsongs.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if rtshow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-ridingtricks.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-ridingtricks.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-ridingtricks.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-ridingtricks.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if atshow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-alchemytechs.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-alchemytechs.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-alchemytechs.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-alchemytechs.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if pashow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-phaseareas.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-phaseareas.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-phaseareas.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-phaseareas.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if tcshow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-tactics.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-tactics.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-tactics.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-tactics.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if ifshow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-infusion.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-infusion.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-infusion.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-infusion.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if bsshow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-barbarousskill.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-barbarousskill.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-barbarousskill.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-barbarousskill.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if ewshow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-essenceweave.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-essenceweave.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-essenceweave.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-essenceweave.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{#if ofshow}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-otherfeature.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-otherfeature.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-otherfeature.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-otherfeature.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{!-- [Round 58] UI/UX audit finding 1: if none of the 9 optional
@@ -653,7 +669,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-sorcerer.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-sorcerer.hbs"}}
           </div>
         </div>
       </div>
@@ -678,7 +694,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-conjurer.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-conjurer.hbs"}}
           </div>
         </div>
       </div>
@@ -698,7 +714,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-wizard.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-wizard.hbs"}}
           </div>
         </div>
       </div>
@@ -718,7 +734,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-priest.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-priest.hbs"}}
           </div>
         </div>
       </div>
@@ -738,7 +754,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-magitech.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-magitech.hbs"}}
           </div>
         </div>
       </div>
@@ -768,7 +784,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-fairy.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-fairy.hbs"}}
           </div>
         </div>
       </div>
@@ -788,7 +804,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-druid.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-druid.hbs"}}
           </div>
         </div>
       </div>
@@ -808,7 +824,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-daemon.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-daemon.hbs"}}
           </div>
         </div>
       </div>
@@ -828,7 +844,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-abyssal.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-abyssal.hbs"}}
           </div>
         </div>
       </div>
@@ -863,7 +879,7 @@
         </div>
         <div class="spelllist-description">
           <div>
-            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells-bibliomancer.hbs"}}
+            {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells-bibliomancer.hbs"}}
           </div>
         </div>
       </div>
@@ -895,7 +911,7 @@
       {{/if}}{{/if}}
       {{#if system.attributes.showspell}}
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-spells.hbs"}}
       </div>
       {{/if}}
     </div>
@@ -911,37 +927,47 @@
         </div>
       </div>
       <div>
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-effects.hbs"}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-effects.hbs"}}
       </div>
     </div>
 
     {{!-- Owned Items Tab --}}
     <div class="tab items" data-group="primary" data-tab="items">
+      {{#if alterRecord}}
+      <div class="alter-inventory-layout">
+        <label class="alter-loot-notes">
+          <span>{{localize "SW25.AlterSheet.LootNotes"}}</span>
+          <textarea name="{{lootNotesField}}" rows="12" {{#unless editable}}readonly{{/unless}}>{{lootNotes}}</textarea>
+        </label>
+      {{/if}}
       <div class="flexcol margin-s">
         <div class="grid grid-4col nogapmargin">
           <div class="grid-span-3"></div>
           <div class="resource-label flex-group-right tooltip"><label for="{{actor._id}}system.money"><i class="fa-solid fa-coins"></i><span class="tooltip-text">{{localize "SW25.Mymoney"}}</span></label> <input id="{{actor._id}}system.money" style="max-width: calc(60% - 7px);" type="text" name="system.money" value="{{system.money}}" data-dtype="Number"/> G</div>
         </div>
         <div>
-          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-items.hbs"}}
+          {{> "systems/sw25-ru-alter/templates/actor/parts/actor-items.hbs"}}
         </div>
         <div>
-          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-weapons.hbs"}}
+          {{> "systems/sw25-ru-alter/templates/actor/parts/actor-weapons.hbs"}}
         </div>
         <div>
-          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-armors.hbs"}}
+          {{> "systems/sw25-ru-alter/templates/actor/parts/actor-armors.hbs"}}
         </div>
         <div>
-          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-accessories.hbs"}}
+          {{> "systems/sw25-ru-alter/templates/actor/parts/actor-accessories.hbs"}}
         </div>
       </div>
+      {{#if alterRecord}}
+      </div>
+      {{/if}}
     </div>
 
     {{!-- Biography Tab --}}
     <div class="tab description flexcol" data-group="primary" data-tab="description">
       <div class="grid grid-5col margin-s">
-        <div class="grid-span-2">
-          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-languages.hbs"}}
+        <div class="grid-span-2 alter-languages">
+          {{> "systems/sw25-ru-alter/templates/actor/parts/actor-languages.hbs"}}
         </div>
         <div class="flexcol grid-span-3">
           <div class="grid {{#if system.isSidebar}}grid-8col{{else}}grid-4col{{/if}} nogapmargin">
@@ -959,7 +985,7 @@
                 {{selectOptions config.actorClasses selected=system.classType localize=true blank="SW25.Item.None"}}
               </select>
             </div>
-            <div class="grid-span-2" style="text-align: center;">
+            <div class="grid-span-2 alter-soulscars" style="text-align: center;">
               <label for="{{actor._id}}impurity" class="resource-label">{{localize "SW25.Attributes.Impurity"}}</label>
               <div class="adjustable-container">
                 <a class="adjustment-button" data-action="decrease" data-property="system.attributes.impurity">
@@ -1067,14 +1093,14 @@
       {{#if (eq system.tabletype "fellow")}}
       <div class="flexcol margin-s">
         <div>
-          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-actions-fellow.hbs"}}
+          {{> "systems/sw25-ru-alter/templates/actor/parts/actor-actions-fellow.hbs"}}
         </div>
       </div>
       {{/if}}
       {{#if (eq system.tabletype "daemon")}}
       <div class="flexcol margin-s">
         <div>
-          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-actions-daemon.hbs"}}
+          {{> "systems/sw25-ru-alter/templates/actor/parts/actor-actions-daemon.hbs"}}
         </div>
       </div>
       {{/if}}
@@ -1085,7 +1111,7 @@
       {{#if system.attributes.showaction}}
       <div class="flexcol margin-s">
         <div>
-          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-actions.hbs"}}
+          {{> "systems/sw25-ru-alter/templates/actor/parts/actor-actions.hbs"}}
         </div>
       </div>
       {{/if}}
@@ -1150,7 +1176,7 @@
       <div id="bookmark-inner">
       <ul class="bookmarks">
       {{#each bookmarks as |item id|}}
-        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-bookmark-item.hbs" item=item}}
+        {{> "systems/sw25-ru-alter/templates/actor/parts/actor-bookmark-item.hbs" item=item}}
       {{/each}}
       <li class="bookmarks--overview">
         {{localize "SW25.AddBookmark"}}

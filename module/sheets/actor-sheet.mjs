@@ -77,7 +77,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
 
   /** @override */
   get template() {
-    return `systems/Sw25-ru-alter/templates/actor/actor-${this.actor.type}-sheet.hbs`;
+    return `systems/sw25-ru-alter/templates/actor/actor-${this.actor.type}-sheet.hbs`;
   }
 
   /* -------------------------------------------- */
@@ -1191,7 +1191,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
           },
         };
         chatData.content = await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-applyall.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-applyall.hbs",
           {
             apply: dataset.apply,
             checktype: checktype,
@@ -1431,7 +1431,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
         {
           formula: roll.formula,
           tooltip: await roll.getTooltip(),
@@ -1508,7 +1508,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
           },
         };
         chatData.content = await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-applyall.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-applyall.hbs",
           {
             apply: dataset.apply,
             powertype: powertype,
@@ -1710,7 +1710,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
     };
 
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+      "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
       {
         formula: chatFormula,
         tooltip: await roll.fakeResult.getTooltip(),
@@ -1850,7 +1850,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
       flavor: label,
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/effect-apply.hbs",
+      "systems/sw25-ru-alter/templates/roll/effect-apply.hbs",
       {
         targetActorName: chatActorName,
         transferEffectName: chatEffectName,
@@ -1987,7 +1987,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
       },
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/rollreq-card.hbs",
+      "systems/sw25-ru-alter/templates/roll/rollreq-card.hbs",
       {
         checkName: checkName,
         message: message,
@@ -2064,7 +2064,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
       },
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/rollreq-card.hbs",
+      "systems/sw25-ru-alter/templates/roll/rollreq-card.hbs",
       {
         checkName: checkName,
         message: message,
@@ -2136,7 +2136,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
       },
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/rollreq-card.hbs",
+      "systems/sw25-ru-alter/templates/roll/rollreq-card.hbs",
       {
         checkName: checkName,
         message: message,
@@ -2857,7 +2857,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
       flavor: label,
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/effect-apply.hbs",
+      "systems/sw25-ru-alter/templates/roll/effect-apply.hbs",
       {
         targetActorName: chatActorName,
         transferEffectName: chatEffectName,
@@ -3021,7 +3021,7 @@ export class SW25ActorSheet extends foundry.appv1.sheets.ActorSheet {
       flavor: label,
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/card-apply.hbs",
+      "systems/sw25-ru-alter/templates/roll/card-apply.hbs",
       {
         name: name,
         materialcards: materialcards,

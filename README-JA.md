@@ -1,4 +1,4 @@
-# Sword World 2.5 Alter — Foundry VTT v14 用（Sw25-ru-alter）
+# Sword World 2.5 Alter — Foundry VTT v14 用（sw25-ru-alter）
 
 [English](README.md) · [Русский](README-RU.md)
 

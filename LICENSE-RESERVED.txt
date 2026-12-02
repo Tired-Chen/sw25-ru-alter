@@ -1,4 +1,4 @@
-Sword World 2.5 Alter (Sw25-ru-alter) — reserved files
+Sword World 2.5 Alter (sw25-ru-alter) — reserved files
 Copyright (c) 2026 IIP0CTOy. All rights reserved.
 
 The files listed below are NOT covered by the MIT License of this repository:
@@ -10,7 +10,7 @@ earlier versions remain under it. This licence applies to the versions named abo
 and to all later versions.
 
 You may:
-- download, install and use these files as part of the Sw25-ru-alter system in your own
+- download, install and use these files as part of the sw25-ru-alter system in your own
   Foundry VTT games, private or public.
 
 Without prior written permission from the author you may not:

@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 2.4.2-alter
+- Add an optional Alter character sheet with compact sections and horizontal tabs, using the existing classic character form and automation.
+- Start the Alter release line with the `-alter` version suffix.
+
 ## 2.4.1-ru.12.4
 - System manifest: bump version to 2.4.1-ru.12.4 and update download URL.
 - Foundry v15 compatibility: qualify deprecated globals (renderTemplate, loadTemplates, ActorSheet, ItemSheet, Actors, Items, DocumentSheetConfig, ActiveEffectConfig).

@@ -46,7 +46,7 @@ export async function growthCheck(actor) {
     `;
 
   let chatContent = await foundry.applications.handlebars.renderTemplate(
-    "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+    "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
     {
       formula: chatFormula,
       tooltip: await roll.getTooltip(),

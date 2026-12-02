@@ -5,6 +5,7 @@ import { SW25ActiveEffect } from "./documents/active-effect.mjs";
 import { SW25Combat, registerSideInitiativeUI } from "./documents/combat.mjs";
 // Import sheet classes.
 import { SW25ActorSheet } from "./sheets/actor-sheet.mjs";
+import { SW25CharacterSheetAlter } from "./sheets/actor-sheet-alter.mjs";
 import { SW25CharacterSheetNew, SW25CharacterSheetCompact } from "./sheets/actor-sheet-new.mjs";
 import { SW25ItemSheet } from "./sheets/item-sheet.mjs";
 import { SW25ActiveEffectConfigV1 } from "./sheets/active-effect-config-V1.mjs";
@@ -544,6 +545,11 @@ Hooks.once("init", function () {
     types: ["character"],
     label: "SW25.SheetLabels.ActorCompact",
   });
+  foundry.documents.collections.Actors.registerSheet(game.system.id, SW25CharacterSheetAlter, {
+    types: ["character"],
+    makeDefault: false,
+    label: "SW25.SheetLabels.ActorAlter",
+  });
   foundry.documents.collections.Items.unregisterSheet("core", foundry.appv1.sheets.ItemSheet);
   foundry.documents.collections.Items.registerSheet("sw25", SW25ItemSheet, {
     makeDefault: true,
@@ -676,13 +682,14 @@ Hooks.once("ready", async () => {
       game.user.isGM && game.user.id === game.users.activeGM?.id;
     if (!isActiveGM) return;
 
-    const currentVersion = game.system.version;
+    // Alter 2.4.2 changes presentation only. Keep the existing data migration target.
+    const dataMigrationVersion = "2.4.1-ru.12.4";
     const storedVersion = game.settings.get("sw25", "systemMigrationVersion");
 
-    if (Migrator.isVersionBefore(storedVersion, currentVersion)) {
+    if (Migrator.isVersionBefore(storedVersion, dataMigrationVersion)) {
       ui.notifications.info(game.i18n.localize("SW25.StartMigration"));
-      await Migrator.migrateWorld(storedVersion, currentVersion);
-      await game.settings.set("sw25", "systemMigrationVersion", currentVersion);
+      await Migrator.migrateWorld(storedVersion, dataMigrationVersion);
+      await game.settings.set("sw25", "systemMigrationVersion", dataMigrationVersion);
       ui.notifications.info(game.i18n.localize("SW25.CompleteMigration"));
     }
   }
@@ -934,7 +941,7 @@ Hooks.on("updateCombat", async (combat, changes, options, userId) => {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/hpmp-apply.hbs",
+        "systems/sw25-ru-alter/templates/roll/hpmp-apply.hbs",
         {
           targetHP: targetHP,
           resultHP: resultHP,

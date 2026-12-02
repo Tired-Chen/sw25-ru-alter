@@ -197,8 +197,17 @@
       "Usespell": "마법,특기 사용",
       "Unidentifiedmon": "알 수 없는 마물"
     },
+    "AlterSheet": {
+      "LootNotes": "몬스터 전리품",
+      "Base": "기본값",
+      "Correction": "보정",
+      "Growth": "성장",
+      "Scores": "능력치",
+      "Modifiers": "보너스"
+    },
     "SheetLabels": {
       "Actor": "SW25 캐릭터 시트",
+      "ActorAlter": "Sword World 2.5 — Alter Sheet",
       "Item": "SW25 아이템 시트",
       "ActiveEffect": "SW25 버프 디버프 시트"
     },

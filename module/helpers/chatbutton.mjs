@@ -145,7 +145,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         };
         chatData.content = await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-applyall.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-applyall.hbs",
           {
             apply: chatapply,
             checktype: checktype,
@@ -439,7 +439,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
         {
           formula: chatFormula,
           tooltip: await roll.getTooltip(),
@@ -599,7 +599,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
         {
           formula: chatFormula,
           tooltip: await roll.fakeResult.getTooltip(),
@@ -671,7 +671,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         },
         content: await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
           {
             formula: chatMessage.flags.sw25.formula,
             tooltip: chatMessage.flags.sw25.tooltip,
@@ -734,7 +734,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         },
         content: await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
           {
             formula: chatMessage.flags.sw25.formula,
             tooltip: chatMessage.flags.sw25.tooltip,
@@ -809,7 +809,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         },
         content: await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
           {
             formula: chatMessage.flags.sw25.formula,
             tooltip: chatMessage.flags.sw25.tooltip,
@@ -868,7 +868,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         },
         content: await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
           {
             formula: chatMessage.flags.sw25.formula,
             tooltip: chatMessage.flags.sw25.tooltip,
@@ -937,7 +937,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         },
         content: await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
           {
             formula: chatMessage.flags.sw25.formula,
             tooltip: chatMessage.flags.sw25.tooltip,
@@ -995,7 +995,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         },
         content: await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
           {
             formula: chatMessage.flags.sw25.formula,
             tooltip: chatMessage.flags.sw25.tooltip,
@@ -1083,7 +1083,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
         },
       },
       content: await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
         {
           formula: chatMessage.flags.sw25.formula,
           tooltip: chatMessage.flags.sw25.tooltip,
@@ -1176,7 +1176,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
         },
       },
       content: await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-power.hbs",
         {
           formula: chatMessage.flags.sw25.formula,
           tooltip: chatMessage.flags.sw25.tooltip,
@@ -1251,7 +1251,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         },
         content: await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
           {
             formula: chatMessage.flags.sw25.formula,
             tooltip: chatMessage.flags.sw25.tooltip,
@@ -1302,7 +1302,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
           },
         },
         content: await foundry.applications.handlebars.renderTemplate(
-          "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+          "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
           {
             formula: chatMessage.flags.sw25.formula,
             tooltip: chatMessage.flags.sw25.tooltip,
@@ -1363,7 +1363,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
     }
 
     let content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/roll-apply.hbs",
+      "systems/sw25-ru-alter/templates/roll/roll-apply.hbs",
       {
         target: targetToken.document.name,
         type: buttonType,
@@ -1430,7 +1430,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
         },
       },
       content: await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
         {
           formula: chatMessage.flags.sw25.formula,
           tooltip: chatMessage.flags.sw25.tooltip,
@@ -1565,7 +1565,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
         });
         if (out) {
           const esc = (v) => Handlebars.escapeExpression(String(v ?? ""));
-          let content = await foundry.applications.handlebars.renderTemplate("systems/Sw25-ru-alter/templates/roll/roll-apply.hbs", {
+          let content = await foundry.applications.handlebars.renderTemplate("systems/sw25-ru-alter/templates/roll/roll-apply.hbs", {
             value: out.value,
             target: `${targetToken.document.name} — ${out.label}`,
             type: buttonType,
@@ -1706,7 +1706,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-apply.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-apply.hbs",
         {
           value: differenceValue,
           target: targetToken.document.name,
@@ -1805,7 +1805,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
       flavor: label,
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/effect-apply.hbs",
+      "systems/sw25-ru-alter/templates/roll/effect-apply.hbs",
       {
         targetActorName: chatActorName,
         transferEffectName: chatEffectName,
@@ -1990,7 +1990,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
     };
 
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/hp-apply.hbs",
+      "systems/sw25-ru-alter/templates/roll/hp-apply.hbs",
       {
         targetHP: base,
         resultHP: base,
@@ -2044,7 +2044,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
       },
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/mp-apply.hbs",
+      "systems/sw25-ru-alter/templates/roll/mp-apply.hbs",
       {
         targetMP: base,
         resultMP: base,
@@ -2118,7 +2118,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
     }
 
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+      "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
       {
         formula: chatFormula,
         tooltip: await roll.getTooltip(),
@@ -2150,7 +2150,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
     lootFlag.sw25.lootCount = lootCount;
 
     const lootContent = await foundry.applications.handlebars.renderTemplate(
-      "systems/Sw25-ru-alter/templates/roll/lootlist.hbs",
+      "systems/sw25-ru-alter/templates/roll/lootlist.hbs",
       {
         flavor: chatMessage.flags.sw25.name,
         lootlist: chatMessage.flags.sw25.lootlist,
@@ -2508,7 +2508,7 @@ async function _chatButton(chatMessage, buttonType, opts = {}) {
         )} <span style="font-size:0.7em;"> ( ${roll.total} + 5 )</span>`;
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/Sw25-ru-alter/templates/roll/roll-check.hbs",
+        "systems/sw25-ru-alter/templates/roll/roll-check.hbs",
         {
           name: name,
           formula: chatFormula,

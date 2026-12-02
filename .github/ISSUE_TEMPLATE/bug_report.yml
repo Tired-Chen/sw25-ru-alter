@@ -10,7 +10,7 @@ body:
     id: version
     attributes:
       label: Версия системы и Foundry / System and Foundry version
-      placeholder: "Sw25-ru-alter 2.4.1-ru.7, Foundry 14.xxx"
+      placeholder: "sw25-ru-alter 2.4.1-ru.7, Foundry 14.xxx"
     validations:
       required: true
   - type: dropdown
