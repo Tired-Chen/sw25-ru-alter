@@ -61,19 +61,16 @@ For the Russian interface of Foundry itself, install the `ru-ru` core translatio
 
 To move a rider and a mount together, you can install the [Rideable](https://foundryvtt.com/packages/rideable) module.
 
-## Support
-
-The system is free. If you want to support the author, you can do it on [Boosty](https://boosty.to/iipoctoy_foundry_vvt) (cards from any country, including Japan). Thank you!
-
 ## Credits
 
 - Original system: [Jean.N](https://github.com/jeannjeann) and the sw25-fvtt contributors (kuouvadis, HikariNoTsurugi, keyslock, Airamhh, Ryotai, CC8788).
 - Based on the Boilerplate system template.
 - Icons: MingCute Icon (https://www.mingcute.com/), Apache License 2.0. © 2025 MingCute Design.
+- SW25-ru: IIP0CTOy (https://github.com/IIP0CTOy/sw25-ru)
 
 ## Bugs
 
-Open an [issue](https://github.com/IIP0CTOy/sw25-ru/issues) with the Foundry version, client language, steps and console errors (F12). Please do not paste rulebook text.
+Open an issue with the Foundry version, client language, steps and console errors (F12). Please do not paste rulebook text.
 
 ## Licence
 
