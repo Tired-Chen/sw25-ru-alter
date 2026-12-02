@@ -2,11 +2,14 @@
 
 [English](README.md) · [日本語](README-JA.md)
 
+
+Тестирование лимитов вайбкодинга а также подгон чарника под нужды моей группы. 
+
 Неофициальная фанатская система, которая автоматизирует игру по Sword World 2.5 в Foundry Virtual Tabletop (v14): листы персонажей и монстров, броски, бой, заклинания и эффекты. Интерфейс на русском, английском, японском и корейском.
 
 > **Бета.** Играть можно, но проверяла одна группа. Об ошибках пишите в [Issues](https://github.com/Tired-Chen/sw25-ru-alter/issues).
 
-Alter основан на [SW25-ru](https://github.com/IIP0CTOy/sw25-ru), форке [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt) от Jean.N и других участников (лицензия MIT).
+Alter основан на [SW25-ru](https://github.com/IIP0CTOy/sw25-ru), форке [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt) от Jean.N и [IIP0CTOy](https://github.com/IIP0CTOy/sw25-ru) (лицензия MIT).
 
 ## Права и отказ от ответственности
 
