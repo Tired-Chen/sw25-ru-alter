@@ -277,7 +277,9 @@
       "Unidentifiedmon": "Unidentified Monster"
     },
     "AlterSheet": {
-      "CustomNotes": "Notes"
+      "CustomNotes": "Notes",
+      "Deposit": "Deposit",
+      "Debt": "Debt"
     },
     "SheetLabels": {
       "Actor": "SW25 Actor Sheet",

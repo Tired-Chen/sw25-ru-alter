@@ -287,7 +287,9 @@
       "Unidentifiedmon": "Неопознанный монстр"
     },
     "AlterSheet": {
-      "CustomNotes": "Заметки"
+      "CustomNotes": "Заметки",
+      "Deposit": "Депозит",
+      "Debt": "Долг"
     },
     "SheetLabels": {
       "Actor": "Лист персонажа SW25",

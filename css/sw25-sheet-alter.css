@@ -1,5 +1,13 @@
+.sw25n-app .alter-balances {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sw25n-app .alter-balance > span {
+  white-space: nowrap;
+}
+
 .sw25n-app .alter-custom-notes {
-  margin: 0.5rem;
   overflow: hidden;
   background: var(--sw-vellum);
   color: var(--sw-ink);

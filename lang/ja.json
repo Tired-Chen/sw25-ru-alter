@@ -203,7 +203,9 @@
       "Unidentifiedmon": "不明の魔物"
     },
     "AlterSheet": {
-      "CustomNotes": "メモ"
+      "CustomNotes": "メモ",
+      "Deposit": "預金",
+      "Debt": "借金"
     },
     "SheetLabels": {
       "Actor": "SW25キャラクターシート",
