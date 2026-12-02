@@ -42,7 +42,7 @@ export async function rollreq() {
     abilities
   ) {
     const html = await foundry.applications.handlebars.renderTemplate(
-      "systems/sw25-ru/templates/roll/rollreq-dialog.hbs",
+      "systems/Sw25-ru-alter/templates/roll/rollreq-dialog.hbs",
       { method, checkname, ability, skilllist, checklist, abilities }
     );
 
@@ -99,7 +99,7 @@ export async function rollreq() {
             }
 
             chatData.content = await foundry.applications.handlebars.renderTemplate(
-              "systems/sw25-ru/templates/roll/rollreq-card.hbs",
+              "systems/Sw25-ru-alter/templates/roll/rollreq-card.hbs",
               {
                 checkName: name,
                 message: message,
@@ -155,7 +155,7 @@ export async function rollreq() {
     abilities
   ) {
     const html = await foundry.applications.handlebars.renderTemplate(
-      "systems/sw25-ru/templates/roll/rollreq-dialog.hbs",
+      "systems/Sw25-ru-alter/templates/roll/rollreq-dialog.hbs",
       { method, checkname, ability, skilllist, checklist, abilities }
     );
     const variable = $(html).find("#variablearea").html();

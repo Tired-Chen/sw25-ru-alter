@@ -77,7 +77,7 @@ export class SW25ActiveEffectConfigV2 extends foundry.applications.sheets.Active
     const render = foundry.applications.handlebars.renderTemplate;
     const src = context.source?.changes ?? [];
     part.changes = await Promise.all(part.changes.map(async (row, i) => {
-      const key = await render("systems/sw25-ru/templates/effect/changes.hbs", { i, change: src[i] ?? {}, effectOptions: context.effectOptions });
+      const key = await render("systems/Sw25-ru-alter/templates/effect/changes.hbs", { i, change: src[i] ?? {}, effectOptions: context.effectOptions });
       return String(row).replace(/<div class="key">[\s\S]*?<\/div>/, key);
     }));
     return part;

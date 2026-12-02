@@ -1,19 +1,20 @@
-本作は、「グループＳＮＥ」及び「株式会社ＫＡＤＯＫＡＷＡ」が権利を有する『ソード・ワールド2.0／2.5』の、二次創作です。  
-(C)GroupSNE (C)KADOKAWA
-
-# Foundry VTT 用 ソード・ワールド2.5 システム（sw25-ru）
+# Sword World 2.5 Alter — Foundry VTT v14 用（Sw25-ru-alter）
 
 [English](README.md) · [Русский](README-RU.md)
 
-Foundry Virtual Tabletop（v14）で『ソード・ワールド2.5』を遊ぶための、非公式のファンメイドのゲームシステムです。キャラクター・魔物シート、ダイスロール、戦闘、魔法、効果の処理を自動化します。インターフェースは日本語・英語・ロシア語・韓国語に対応しています。
+Foundry Virtual Tabletop（v14）で『ソード・ワールド2.5』を遊ぶための、非公式のファンメイドのゲームシステムです。キャラクター・魔物シート、ダイスロール、戦闘、魔法、効果の処理を自動化します。インターフェースは英語・ロシア語・日本語・韓国語に対応しています。
 
-> **ベータ版です。** 遊べる状態ですが、テストしたのは1グループだけです。不具合は [Issues](https://github.com/IIP0CTOy/sw25-ru/issues) へお願いします（日本語で大丈夫です）。
+> **ベータ版です。** 遊べる状態ですが、テストしたのは1グループだけです。不具合は [Issues](https://github.com/Tired-Chen/sw25-ru-alter/issues) へお願いします。
 
-Jean.N さんと協力者の皆さんによる [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt)（MITライセンス）のフォークです。
+Alter は [SW25-ru](https://github.com/IIP0CTOy/sw25-ru) をベースにしています。SW25-ru は Jean.N さんと協力者の皆さんによる [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt)（MITライセンス）のフォークです。
 
-## 権利について
+## 権利と免責事項
 
 本システムは非公式の二次創作で、無料・非営利で配布しています。グループＳＮＥ様・株式会社ＫＡＤＯＫＡＷＡ様とは関係がなく、公認を受けたものではありません。
+
+本作は、「グループＳＮＥ」及び「株式会社ＫＡＤＯＫＡＷＡ」が権利を有する『ソード・ワールド2.0／2.5』の、二次創作です。
+
+(C)GroupSNE (C)KADOKAWA
 
 ルールブックの代わりにはなりません。ルールブックの本文、世界設定の文章、魔物データ、魔法やアイテムの解説文、イラストや地図は一切含まれていません。遊ぶにはルールブックが必要です。
 
@@ -47,37 +48,31 @@ Jean.N さんと協力者の皆さんによる [sw25-fvtt](https://github.com/je
 - 戦闘中に自動で切れる時間制の効果、再生や継続ダメージ。
 - 技能ごとのリソース：バードの楽素、アルケミストのカード、エンハンサーの練技など。
 - 複数部位の魔物、範囲・射線の能力。
-- キャラクター作成ウィザード、休息、成長、戦利品、簡単なショップ、セッション終了時の報酬。
+- キャラクター作成ウィザード、休息、成長、戦利品、簡単なショップ。
 
 ## インストール
 
-Foundry VTT → ゲームシステム → システムをインストール → 次のマニフェストURLを貼り付け：
+Sword World 2.5 Alterをインストールするには、Foundry VTT → ゲームシステム → システムをインストールと進み、次のマニフェストURLを貼り付けます。
 
 ```
-https://github.com/IIP0CTOy/sw25-ru/releases/latest/download/system.json
+https://github.com/Tired-Chen/sw25-ru-alter/releases/latest/download/system.json
 ```
 
-ワールド作成時にシステム「Sword World 2.5 Plus」を選んでください。Foundry本体を日本語にするには、日本語化モジュール（例：`lang-ja`）を入れてください。
+Foundry本体をロシア語にするには、コア翻訳モジュール `ru-ru` をインストールしてください。
 
 騎手と騎獣を一緒に動かすには、モジュール [Rideable](https://foundryvtt.com/packages/rideable) を入れることができます。
-
-初回起動時、GMの言語が日本語ならスターター辞典とガイドも日本語で作られます。あとから言語を変えるときは、「辞典」タブの「SW25：スターター辞典」ボタンから選べます。
-
-**元の sw25-fvtt との併用について：** このシステムのIDは `sw25-ru` で、元の `sw25` とは別のシステムです。同じFoundryに両方入れられますが、ワールドはどちらか一方のシステムで作ります。
-
-## 応援について
-
-本システムは無料です。作者を応援していただける場合は [Boosty](https://boosty.to/iipoctoy_foundry_vvt) からお願いします（日本のカードも使えます。登録が必要です）。BOOTHのBOOSTは作者が受け取れないため、ご遠慮ください。
 
 ## クレジット
 
 - 元のシステム：[Jean.N](https://github.com/jeannjeann) さんと sw25-fvtt の協力者の皆さん（kuouvadis、HikariNoTsurugi、keyslock、Airamhh、Ryotai、CC8788）。
 - Boilerplate システムテンプレートをもとにしています。
 - アイコン：MingCute Icon（https://www.mingcute.com/）、Apache License 2.0。© 2025 MingCute Design.
+- SW25-ru — [IIP0CTOy](https://github.com/IIP0CTOy/sw25-ru)。
+- Sword World 2.5 Alter — Beato。
 
 ## 不具合報告
 
-[Issue](https://github.com/IIP0CTOy/sw25-ru/issues) に、Foundryのバージョン、クライアントの言語、手順、コンソールのエラー（F12）を書いてください。ルールブックの文章は貼らないでください。
+[Issue](https://github.com/Tired-Chen/sw25-ru-alter/issues) に、Foundryのバージョン、クライアントの言語、手順、コンソールのエラー（F12）を書いてください。ルールブックの文章は貼らないでください。
 
 ## ライセンス
 

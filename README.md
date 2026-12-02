@@ -1,12 +1,12 @@
-# Sword World 2.5 for Foundry VTT v14 (sw25-ru)
+# Sword World 2.5 Alter for Foundry VTT v14 (Sw25-ru-alter)
 
 [日本語](README-JA.md) · [Русский](README-RU.md)
 
-An unofficial, fan-made game system that automates Sword World 2.5 play in Foundry Virtual Tabletop (v14): character and monster sheets, dice rolls, combat, spells and effects. Interface in English, Russian
+An unofficial, fan-made game system that automates Sword World 2.5 play in Foundry Virtual Tabletop (v14): character and monster sheets, dice rolls, combat, spells and effects. The interface is available in English, Russian, Japanese and Korean.
 
-> **Beta.** The system is playable, but it has been tested by one group. Please report bugs: [Issues](https://github.com/IIP0CTOy/sw25-ru/issues).
+> **Beta.** The system is playable, but it has been tested by one group. Please report bugs: [Issues](https://github.com/Tired-Chen/sw25-ru-alter/issues).
 
-It is a fork of [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt) by Jean.N and contributors (MIT licence).
+Alter is based on [SW25-ru](https://github.com/IIP0CTOy/sw25-ru), a fork of [sw25-fvtt](https://github.com/jeannjeann/sw25-fvtt) by Jean.N and contributors (MIT licence).
 
 ## Rights and disclaimer
 
@@ -51,10 +51,10 @@ Weapons, armour, items, spells, talents and monsters are not included. Game mast
 
 ## Installation
 
-Foundry VTT → Game Systems → Install System → paste this manifest URL:
+To install Sword World 2.5 Alter, open Foundry VTT → Game Systems → Install System and paste the following manifest URL.
 
 ```
-https://github.com/IIP0CTOy/sw25-ru/releases/latest/download/system.json
+https://github.com/Tired-Chen/sw25-ru-alter/releases/latest/download/system.json
 ```
 
 For the Russian interface of Foundry itself, install the `ru-ru` core translation module.
@@ -67,10 +67,11 @@ To move a rider and a mount together, you can install the [Rideable](https://fou
 - Based on the Boilerplate system template.
 - Icons: MingCute Icon (https://www.mingcute.com/), Apache License 2.0. © 2025 MingCute Design.
 - SW25-ru: IIP0CTOy (https://github.com/IIP0CTOy/sw25-ru)
+- Sword World 2.5 Alter — Beato.
 
 ## Bugs
 
-Open an issue with the Foundry version, client language, steps and console errors (F12). Please do not paste rulebook text.
+Open an [issue](https://github.com/Tired-Chen/sw25-ru-alter/issues) with the Foundry version, client language, steps and console errors (F12). Please do not paste rulebook text.
 
 ## Licence
 

@@ -1,5 +1,5 @@
 /*
- * Sword World 2.5 Plus (sw25-ru)
+ * Sword World 2.5 Alter (Sw25-ru-alter)
  * Copyright (c) 2026 IIP0CTOy. All rights reserved.⁠​‌​​‌​​‌​‌​​‌​​‌​‌​‌​​​​​​‌‌​​​​​‌​​​​‌‌​‌​‌​‌​​​‌​​‌‌‌‌​‌‌‌‌​​‌​​‌​‌‌‌‌​‌‌‌​​‌‌​‌‌‌​‌‌‌​​‌‌​​‌​​​‌‌​‌​‌​​‌​‌‌​‌​‌‌‌​​‌​​‌‌‌​‌​‌​​‌​‌‌‌‌​​‌‌‌​​​​​‌‌​​​‌​​‌‌​​‌​​‌‌​​‌‌​​​‌‌‌​​‌​​‌‌​​​​⁠
  * NOT covered by the MIT License of this repository (since 2.4.1-ru.11.3): see LICENSE-RESERVED.txt.
  */
@@ -26,7 +26,7 @@ import { featOf } from "../helpers/feats.mjs";
 // The stylesheet is injected here instead of system.json "styles" so that the
 // sheet works after a plain F5, without relaunching the world.
 // TODO: move to system.json once the redesign is accepted.
-const CSS_PATH = "systems/sw25-ru/css/sw25-sheet-new.css";
+const CSS_PATH = "systems/Sw25-ru-alter/css/sw25-sheet-new.css";
 if (!document.querySelector(`link[data-sw25n]`)) {
   const link = document.createElement("link");
   link.rel = "stylesheet";
@@ -235,7 +235,7 @@ export class SW25CharacterSheetNew extends SW25ActorSheet {
 
   /** @override */
   get template() {
-    return "systems/sw25-ru/templates/actor/actor-character-sheet-new.hbs";
+    return "systems/Sw25-ru-alter/templates/actor/actor-character-sheet-new.hbs";
   }
 
   /**

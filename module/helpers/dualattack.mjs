@@ -1,5 +1,5 @@
 /*
- * Sword World 2.5 Plus (sw25-ru)
+ * Sword World 2.5 Alter (Sw25-ru-alter)
  * Copyright (c) 2026 IIP0CTOy. All rights reserved.⁠​‌​​‌​​‌​‌​​‌​​‌​‌​‌​​​​​​‌‌​​​​​‌​​​​‌‌​‌​‌​‌​​​‌​​‌‌‌‌​‌‌‌‌​​‌​​‌​‌‌‌‌​‌‌‌​​‌‌​‌‌‌​‌‌‌​​‌‌​​‌​​​‌‌​‌​‌​​‌​‌‌​‌​‌‌‌​​‌​​‌‌‌​‌​‌​​‌​‌‌‌‌​​‌‌​​‌‌​‌‌​​​‌‌​​‌‌​‌‌‌​‌‌​​‌​‌​​‌‌​‌​‌​​‌‌​​‌​⁠
  * NOT covered by the MIT License of this repository (since 2.4.1-ru.11.3): see LICENSE-RESERVED.txt.
  */
@@ -51,7 +51,7 @@ export async function attackCard(actor, item, targets, mods = {}) {
   const damage = actor.system.attributes.damage;
   const tags = DamageSupporter.createChatTag(elements, damage, actor.system.classType, DamageSupporter.getWeaponAttributes(item));
   const tooltip = await roll.getTooltip();
-  const content = await foundry.applications.handlebars.renderTemplate("systems/sw25-ru/templates/roll/roll-check.hbs", {
+  const content = await foundry.applications.handlebars.renderTemplate("systems/Sw25-ru-alter/templates/roll/roll-check.hbs", {
     formula: roll.formula, tooltip, critical, fumble, total: roll.total,
     apply: item.system.applycheck, checktype: item.system.checkTypesButton ?? "", targetName,
     resusetext: ammoLine ? `<div style="text-align: right;">${ammoLine}</div>` : undefined,

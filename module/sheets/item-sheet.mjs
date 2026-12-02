@@ -27,7 +27,7 @@ export class SW25ItemSheet extends foundry.appv1.sheets.ItemSheet {
 
   /** @override */
   get template() {
-    const path = "systems/sw25-ru/templates/item";
+    const path = "systems/Sw25-ru-alter/templates/item";
     // Return a single sheet for all item types.
     // return `${path}/item-sheet.hbs`;
 
@@ -640,7 +640,7 @@ export class SW25ItemSheet extends foundry.appv1.sheets.ItemSheet {
     const isAbyss = 0 < getAbyss || 0 < keepAbyss;
 
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/sw25-ru/templates/roll/session-info.hbs",
+      "systems/Sw25-ru-alter/templates/roll/session-info.hbs",
       {
         title: title,
         isGamel: isGamel,

@@ -78,7 +78,7 @@ export async function mpCost(
     };
 
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/sw25-ru/templates/roll/mp-apply.hbs",
+      "systems/Sw25-ru-alter/templates/roll/mp-apply.hbs",
       {
         cost: costValue,
         targetMP: targetMP,
@@ -127,7 +127,7 @@ export async function mpCost(
       },
     };
     chatData.content = await foundry.applications.handlebars.renderTemplate(
-      "systems/sw25-ru/templates/roll/mp-apply.hbs",
+      "systems/Sw25-ru-alter/templates/roll/mp-apply.hbs",
       {
         cost: costMes,
         targetMP: base,
@@ -222,7 +222,7 @@ export async function hpCost(token, cost, max, name, type) {
   };
 
   chatData.content = await foundry.applications.handlebars.renderTemplate(
-    "systems/sw25-ru/templates/roll/hp-apply.hbs",
+    "systems/Sw25-ru-alter/templates/roll/hp-apply.hbs",
     {
       nofix: nofix,
       formula: costLabel,

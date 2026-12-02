@@ -1,4 +1,4 @@
-{{!-- Sword World 2.5 Plus (sw25-ru). Copyright (c) 2026 IIP0CTOy. All rights reserved.⁠​‌​​‌​​‌​‌​​‌​​‌​‌​‌​​​​​​‌‌​​​​​‌​​​​‌‌​‌​‌​‌​​​‌​​‌‌‌‌​‌‌‌‌​​‌​​‌​‌‌‌‌​‌‌‌​​‌‌​‌‌‌​‌‌‌​​‌‌​​‌​​​‌‌​‌​‌​​‌​‌‌​‌​‌‌‌​​‌​​‌‌‌​‌​‌​​‌​‌‌‌‌​‌‌​​‌​​​​‌‌​‌‌‌​​‌‌​​‌‌​​‌‌​‌​‌​‌‌​​‌​​​‌‌​​​​‌⁠ NOT covered by the MIT License of this repository (since 2.4.1-ru.11.3): see LICENSE-RESERVED.txt. --}}
+{{!-- Sword World 2.5 Alter (Sw25-ru-alter). Copyright (c) 2026 IIP0CTOy. All rights reserved.⁠​‌​​‌​​‌​‌​​‌​​‌​‌​‌​​​​​​‌‌​​​​​‌​​​​‌‌​‌​‌​‌​​​‌​​‌‌‌‌​‌‌‌‌​​‌​​‌​‌‌‌‌​‌‌‌​​‌‌​‌‌‌​‌‌‌​​‌‌​​‌​​​‌‌​‌​‌​​‌​‌‌​‌​‌‌‌​​‌​​‌‌‌​‌​‌​​‌​‌‌‌‌​‌‌​​‌​​​​‌‌​‌‌‌​​‌‌​​‌‌​​‌‌​‌​‌​‌‌​​‌​​​‌‌​​​​‌⁠ NOT covered by the MIT License of this repository (since 2.4.1-ru.11.3): see LICENSE-RESERVED.txt. --}}
 {{!-- SW25-RU new character sheet (redesign, layer 1). Generated from actor-character-sheet.hbs:
      roll buttons, form fields and tab bodies are carried over verbatim so SW25ActorSheet handlers keep working.
      Fellow mode (system.toFellow) is intentionally not supported here. --}}
@@ -8,12 +8,12 @@
   <div class="n-row-main">
     <a class="rollable n-row-img" data-roll-type="item"><img src="{{item.img}}" title="{{item.name}}" width="30" height="30"/></a>
     <div class="n-row-text">
-      <h4 class="{{#if spell}}spell-label{{else}}item-label{{/if}}">{{#if spell}}{{#if item.system.level}}<span class="n-lv">{{item.system.level}}</span>{{/if}}{{/if}}<span class="n-marks">{{> "systems/sw25-ru/templates/helper/action-marks.hbs"}}</span>{{item.name}}</h4>
+      <h4 class="{{#if spell}}spell-label{{else}}item-label{{/if}}">{{#if spell}}{{#if item.system.level}}<span class="n-lv">{{item.system.level}}</span>{{/if}}{{/if}}<span class="n-marks">{{> "systems/Sw25-ru-alter/templates/helper/action-marks.hbs"}}</span>{{item.name}}</h4>
       <div class="n-row-meta">{{#if item.system.mpcost}}<span class="mpcost n-tag n-tag-mp" data-cost="{{item.system.mpcost}}" data-label="{{item.name}}" data-type="{{item.type}}">{{localize "SW25.Mp"}} {{item.system.mpcost}}</span>{{/if}}{{#if item.system.hpcost}}<span class="hpcost n-tag n-tag-hp" data-cost="{{item.system.hpcost}}" data-max="{{item.system.maxhpcost}}" data-label="{{item.name}}" data-type="{{item.type}}">{{localize "SW25.Hp"}} {{item.system.hpcost}}</span>{{/if}}{{#if (eq item.type "tactics")}}{{#if (eq item.system.type "drum")}}<span class="n-tag">{{item.system.linename}}</span>{{/if}}{{#if (eq item.system.type "camp")}}{{#if item.system.cond}}<span class="n-tag">{{item.system.cond}}</span>{{/if}}{{/if}}{{#if item.system.get}}<span class="tacspowerget n-tag n-tag-get" data-tooltip="{{localize "SW25.Item.Tactics.Get"}}">{{item.system.get}}</span>{{/if}}{{#if item.system.cost}}<span class="tacspowercost n-tag n-tag-cost" data-tooltip="{{localize "SW25.Cost"}}">{{item.system.cost}}</span>{{/if}}{{/if}}{{#if (eq item.type "phasearea")}}<span class="n-tag n-tag-qi">{{item.system.typename}}: {{item.system.mincost}}{{#unless (eq item.system.maxcost 0)}}–{{item.system.maxcost}}{{/unless}}</span>{{/if}}{{#if (eq item.type "alchemytech")}}{{#unless (eq item.system.red 0)}}<span class="n-tag n-card-red">{{localize "SW25.Item.Alchemytech.Red"}} {{item.system.red}}</span>{{/unless}}{{#unless (eq item.system.green 0)}}<span class="n-tag n-card-green">{{localize "SW25.Item.Alchemytech.Green"}} {{item.system.green}}</span>{{/unless}}{{#unless (eq item.system.black 0)}}<span class="n-tag n-card-black">{{localize "SW25.Item.Alchemytech.Black"}} {{item.system.black}}</span>{{/unless}}{{#unless (eq item.system.white 0)}}<span class="n-tag n-card-white">{{localize "SW25.Item.Alchemytech.White"}} {{item.system.white}}</span>{{/unless}}{{#unless (eq item.system.gold 0)}}<span class="n-tag n-card-gold">{{localize "SW25.Item.Alchemytech.Gold"}} {{item.system.gold}}</span>{{/unless}}{{/if}}{{#if (eq item.type "magicalsong")}}{{#if (eq item.system.type "song")}}<span class="notesget n-tag n-tag-get">{{#unless (eq item.system.upget 0)}}<i class="fa-solid fa-arrow-turn-up"></i>{{item.system.upget}}{{/unless}}{{#unless (eq item.system.downget 0)}}<i class="fa-solid fa-arrow-turn-down"></i>{{item.system.downget}}{{/unless}}{{#unless (eq item.system.charmget 0)}}<i class="fa-regular fa-heart"></i>{{item.system.charmget}}{{/unless}}</span><span class="notesaddget n-tag">{{#unless (eq item.system.upadd 0)}}<i class="fa-solid fa-arrow-turn-up"></i>{{item.system.upadd}}{{/unless}}{{#unless (eq item.system.downadd 0)}}<i class="fa-solid fa-arrow-turn-down"></i>{{item.system.downadd}}{{/unless}}{{#unless (eq item.system.charmadd 0)}}<i class="fa-regular fa-heart"></i>{{item.system.charmadd}}{{/unless}}({{item.system.singpoint}})</span>{{/if}}{{#if (eq item.system.type "final")}}<span class="notescost n-tag n-tag-cost">{{#unless (eq item.system.upcost 0)}}<i class="fa-solid fa-arrow-turn-up"></i>{{item.system.upcost}}{{/unless}}{{#unless (eq item.system.downcost 0)}}<i class="fa-solid fa-arrow-turn-down"></i>{{item.system.downcost}}{{/unless}}{{#unless (eq item.system.charmcost 0)}}<i class="fa-regular fa-heart"></i>{{item.system.charmcost}}{{/unless}}</span>{{/if}}{{/if}}{{#if (and item.system.app (ne item.system.app "-"))}}<span class="n-tag">{{item.system.app}}</span>{{/if}}{{#if (and item.system.rank (ne item.system.rank "-") (ne item.type "tactics"))}}<span class="n-tag">{{localize "SW25.Item.Rank"}} {{item.system.rank}}</span>{{/if}}{{#if (and item.system.target (ne item.system.target "-"))}}<span class="n-tag">{{item.system.target}}</span>{{/if}}{{#if (and item.system.rangeshape (ne item.system.rangeshape "-"))}}<span class="n-tag">{{item.system.rangeshape}}</span>{{/if}}{{#if (and item.system.time (ne item.system.time "-"))}}<span class="n-tag">{{item.system.time}}</span>{{/if}}{{#if (and item.system.resistname (ne item.system.resistname "-"))}}<span class="n-tag n-tag-res">{{item.system.resistname}}</span>{{/if}}{{#if (and item.system.propname (ne item.system.propname "-"))}}<span class="n-tag n-tag-prop">{{item.system.propname}}</span>{{/if}}{{#if (and item.system.support (ne item.system.support "-"))}}<span class="n-tag">{{item.system.support}}</span>{{/if}}{{#if (and item.system.rtpart (ne item.system.rtpart "-"))}}<span class="n-tag">{{item.system.rtpart}}</span>{{/if}}{{#if (and item.system.itpart (ne item.system.itpart "-"))}}<span class="n-tag">{{item.system.itpart}}</span>{{/if}}</div>
     </div>
     <div class="n-row-acts">
       {{#if (eq item.system.type "bibliomancer")}}<div class="item-equip"><label class="equip-toggle"><input class="eq-change" type="checkbox" name="system.equip" data-dtype="Boolean" {{#if item.system.equip}} checked {{/if}}/></label></div>{{/if}}
-      {{> "systems/sw25-ru/templates/actor/parts/actor-useitems.hbs" item=item}}
+      {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-useitems.hbs" item=item}}
       {{#if (eq item.type "alchemytech")}}<span class="n-cards"><a class="materialcardcost">B</a><a class="materialcardcost">A</a><a class="materialcardcost">S</a><a class="materialcardcost">SS</a></span>{{/if}}
       {{#if (or spell item.system.usedice item.system.usepower item.system.useeffect item.system.mpcost item.system.hpcost (eq item.type "tactics") (eq item.type "phasearea") (eq item.type "alchemytech") (eq item.type "magicalsong") (eq item.type "essenceweave"))}}<a class="rollable n-btn n-btn-use" data-roll-type="item">{{#if spell}}{{localize "SW25.NewSheet.Cast"}}{{else}}{{localize "SW25.Use"}}{{/if}}</a>{{/if}}
       <a class="changebookmark n-star{{#if item.system.bookmark}} on{{/if}}" data-tooltip="{{localize "SW25.NewSheet.Fav"}}"><i class="{{#if item.system.bookmark}}fa-solid{{else}}fa-regular{{/if}} fa-star"></i></a>
@@ -318,7 +318,7 @@
                     <div class="n-row-meta"><span class="n-tag n-tag-{{item.type}}">{{localize (concat "TYPES.Item." item.type)}}</span>{{#if system.mpcost}}<span class="mpcost n-tag n-tag-mp" data-cost="{{item.system.mpcost}}" data-label="{{item.name}}" data-type="{{item.type}}">{{localize "SW25.Mp"}} {{system.mpcost}}</span>{{/if}}{{#if system.hpcost}}<span class="hpcost n-tag n-tag-hp" data-cost="{{item.system.hpcost}}" data-max="{{item.system.maxhpcost}}" data-label="{{item.name}}" data-type="{{item.type}}">{{localize "SW25.Hp"}} {{system.hpcost}}</span>{{/if}}{{#if system.rangeshape}}<span class="n-tag">{{system.rangeshape}}</span>{{/if}}{{#if system.time}}<span class="n-tag">{{system.time}}</span>{{/if}}</div>
                   </div>
                   <div class="n-row-acts">
-                    {{> "systems/sw25-ru/templates/actor/parts/actor-useitems.hbs" item=item}}
+                    {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-useitems.hbs" item=item}}
                     <a class="rollable n-btn n-btn-use" data-roll-type="item">{{localize "SW25.Use"}}</a>
                     <a class="changebookmark n-star on" data-tooltip="{{localize "SW25.NewSheet.Unstar"}}"><i class="fa-solid fa-star"></i></a>
                   </div>
@@ -331,7 +331,7 @@
           </section>
           <section class="n-card n-res">
             <h3>{{localize "SW25.Resource"}}</h3>
-            {{> "systems/sw25-ru/templates/actor/parts/actor-resources.hbs"}}
+            {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-resources.hbs"}}
           </section>
         </div>
         <div class="n-col">
@@ -508,11 +508,11 @@
       </section>
       <section class="n-card n-classes-card">
         <h3>{{localize "SW25.Skillname"}}</h3>
-        {{> "systems/sw25-ru/templates/actor/parts/actor-checkskills.hbs"}}
+        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-checkskills.hbs"}}
       </section>
       <section class="n-card n-checks-card">
         <h3>{{localize "SW25.Check"}}</h3>
-        {{> "systems/sw25-ru/templates/actor/parts/actor-checks.hbs"}}
+        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-checks.hbs"}}
       </section>
     </div>
 
@@ -675,11 +675,11 @@
       {{/if}}{{/if}}
       {{#if ofshow}}
       <div>
-        {{> "systems/sw25-ru/templates/actor/parts/actor-otherfeature.hbs"}}
+        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-otherfeature.hbs"}}
       </div>
       {{else}}{{#if system.attributes.showfeature}}
       <div>
-        {{> "systems/sw25-ru/templates/actor/parts/actor-otherfeature.hbs"}}
+        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-otherfeature.hbs"}}
       </div>
       {{/if}}{{/if}}
       {{!-- [Round 58] UI/UX audit finding 1: if none of the 9 optional⁠​‌‌‌​​‌‌​‌‌‌​‌‌‌​​‌‌​​‌​​​‌‌​‌​‌​‌‌‌​​‌​​‌‌‌​‌​‌​​‌​‌‌​‌​‌‌​​‌​​​​‌‌​‌‌‌​​‌‌​​‌‌​​‌‌​‌​‌​‌‌​​‌​​​‌‌​​​​‌​​‌​‌‌​‌​‌‌​​​‌​⁠
@@ -997,7 +997,7 @@
       {{/if}}{{/if}}
       {{#if system.attributes.showspell}}
       <div>
-        {{> "systems/sw25-ru/templates/actor/parts/actor-spells.hbs"}}
+        {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-spells.hbs"}}
       </div>
       {{/if}}
     </div>
@@ -1010,16 +1010,16 @@
           <div class="resource-label flex-group-right tooltip"><label for="{{actor._id}}system.money"><i class="fa-solid fa-coins"></i><span class="tooltip-text">{{localize "SW25.Mymoney"}}</span></label> <input id="{{actor._id}}system.money" style="max-width: calc(60% - 7px);" type="text" name="system.money" value="{{system.money}}" data-dtype="Number"/> G</div>
         </div>
         <div>
-          {{> "systems/sw25-ru/templates/actor/parts/actor-items.hbs"}}
+          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-items.hbs"}}
         </div>
         <div>
-          {{> "systems/sw25-ru/templates/actor/parts/actor-weapons.hbs"}}
+          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-weapons.hbs"}}
         </div>
         <div>
-          {{> "systems/sw25-ru/templates/actor/parts/actor-armors.hbs"}}
+          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-armors.hbs"}}
         </div>
         <div>
-          {{> "systems/sw25-ru/templates/actor/parts/actor-accessories.hbs"}}
+          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-accessories.hbs"}}
         </div>
       </div>
     </div>
@@ -1089,7 +1089,7 @@
     <div class="tab description flexcol" data-group="primary" data-tab="description">
       <div class="grid grid-5col margin-s">
         <div class="grid-span-2">
-          {{> "systems/sw25-ru/templates/actor/parts/actor-languages.hbs"}}
+          {{> "systems/Sw25-ru-alter/templates/actor/parts/actor-languages.hbs"}}
         </div>
         <div class="flexcol grid-span-3">
           <div class="grid {{#if system.isSidebar}}grid-8col{{else}}grid-4col{{/if}} nogapmargin">

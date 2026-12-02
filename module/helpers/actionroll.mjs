@@ -75,7 +75,7 @@ export async function actionRoll(element, actor) {
   
   const canceldialog = actorData.canceldialog;
   chatData.content = await foundry.applications.handlebars.renderTemplate(
-    "systems/sw25-ru/templates/roll/roll-action.hbs",
+    "systems/Sw25-ru-alter/templates/roll/roll-action.hbs",
     {
       total: total,
       actions: action,

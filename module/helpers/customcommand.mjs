@@ -187,7 +187,7 @@ export async function customCommand(command, messageData, parameters) {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/sw25-ru/templates/roll/roll-power.hbs",
+        "systems/Sw25-ru-alter/templates/roll/roll-power.hbs",
         {
           formula: chatFormula,
           tooltip: await roll.fakeResult.getTooltip(),

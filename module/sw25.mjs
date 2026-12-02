@@ -934,7 +934,7 @@ Hooks.on("updateCombat", async (combat, changes, options, userId) => {
       };
 
       chatData.content = await foundry.applications.handlebars.renderTemplate(
-        "systems/sw25-ru/templates/roll/hpmp-apply.hbs",
+        "systems/Sw25-ru-alter/templates/roll/hpmp-apply.hbs",
         {
           targetHP: targetHP,
           resultHP: resultHP,

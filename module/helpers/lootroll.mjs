@@ -64,7 +64,7 @@ export async function lootRoll(actor) {
   };
 
   chatData.content = await foundry.applications.handlebars.renderTemplate(
-    "systems/sw25-ru/templates/roll/lootlist.hbs",
+    "systems/Sw25-ru-alter/templates/roll/lootlist.hbs",
     {
       flavor: actorName,
       lootlist: shards ? `<p>${L2("Всегда", "Always")}: ${shardLootLine(shards)}</p>${lootlist ?? ""}` : lootlist,

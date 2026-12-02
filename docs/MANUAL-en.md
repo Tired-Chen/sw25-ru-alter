@@ -357,7 +357,7 @@ Each item can be configured in detail. This is done mainly from the Details tab.
   - [✔ MPR]MP Recovery is applied to the target and their MP is increased. This will not increase the target's MP value above their maximum value.
 
 ### Generic Power Table
-- **sw25-ru:** this build ships no "Reference Data" compendium. A built-in power table is used; a "Reference Data" journal with a "Reference Power Table" page in your world still overrides it, as described below.
+- **Sw25-ru-alter:** this build ships no "Reference Data" compendium. A built-in power table is used; a "Reference Data" journal with a "Reference Power Table" page in your world still overrides it, as described below.
 - If the item's power table is blank, the generic power table is referenced and the result is displayed.
 - The order of referencing is Item Settings → Generic Power Table in the world → Generic Power Table in the dictionary.
   - The order of reference in the dictionary is alphabetical order of the dictionary name.
